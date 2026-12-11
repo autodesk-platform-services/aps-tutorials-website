@@ -7,7 +7,11 @@ module.exports = {
     url: 'https://tutorials.autodesk.io',
     baseUrl: '/',
     onBrokenLinks: 'throw',
-    onBrokenMarkdownLinks: 'warn',
+    markdown: {
+        hooks: {
+            onBrokenMarkdownLinks: 'warn'
+        }
+    },
     favicon: 'https://cdn.autodesk.io/favicon.ico',
     organizationName: 'autodesk-platform-services',
     projectName: 'aps-tutorials-website',
