@@ -2,6 +2,9 @@
   "name": "aps-tutorials-website",
   "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "vendor/domutils"
+  ],
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
@@ -50,6 +53,18 @@
     "uuid": "^14.0.3",
     "serialize-javascript": "^7.1.5",
     "css-what": "^8.1.0",
-    "parse5": "^8.1.1"
+    "parse5": "^8.1.1",
+    "cheerio": {
+      "domutils": "^4.1.2"
+    },
+    "cheerio-select": {
+      "domutils": "^4.1.2"
+    },
+    "css-select": {
+      "domutils": "^4.1.2"
+    },
+    "htmlparser2": {
+      "domutils": "^4.1.2"
+    }
   }
 }

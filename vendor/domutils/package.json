@@ -1,0 +1,12 @@
+{
+  "name": "domutils",
+  "version": "4.1.2",
+  "private": true,
+  "description": "Patched domutils 4 plus the node type helpers it removed, for dependents that still expect domutils 2 or 3",
+  "type": "module",
+  "exports": "./index.js",
+  "dependencies": {
+    "domhandler": "^6.0.1",
+    "domutils-v4": "npm:domutils@^4.1.2"
+  }
+}
